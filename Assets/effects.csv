@@ -1,0 +1,77 @@
+diceValue,effect,description,turnCount,applies
+1,Critical Fail!,"All other players get an UNO! They keep one random card and give the rest of their cards to the user.",1,one
+2,Swap Hands,"User swaps their hand with a chosen player's.",1,one
+3,Diplomatic Immunity,"All special cards (excluding wild cards) can't affect you. This lasts for 2 turns.",2,one
+4,Guido Mista,"User keeps drawing until they get a 4.",1,one
+5,Magic Mirror,"Another player plays a plus or a skip card on you reflects back on them if it's placed on you. This lasts for 2 turns.",2,one
+6,Kicking the Dead Horse,"The person with the least number of cards draws 3 cards.",1,one
+7,Democracy,"Everyone votes on a person. The person with the most votes draws 6 cards.",1,all
+8,Dyscalculia,"A chosen player cannot place down any number cards for 2 turns.",2,one
+9,Dyslexia,"A chosen player cannot place down any special cards for 2 turns.",2,one
+10,Pot of Greed,"User keeps on drawing cards until they get 2 special cards. Any non-special cards that were drawn are shuffled and returned to the main pile.",1,one
+11,Gambling Addiction,"Everyone must place down a chosen special card (if any) into a small & separate pile face-down. Whoever wins a R-P-S match wins all the special cards.",1,all
+12,Equalizer,"Everyone places their cards into one deck. This deck is then shuffled and distributed amongst everyone equally. Any leftover cards are discarded under the drawing pile.",1,all
+13,The DOOM DIMENSION,"Any card that gets played (excluding wild cards) can never be played again for the rest of the game. This lasts for 2 turns.",2,all
+14,Golden Mushroom,"The person with the most cards removes half their cards from their hand.",1,all
+15,Blue Shell,"The person with the least cards draws half the number of cards in their current hand. Those with an UNO must draw 3 cards.",1,all
+16,Juggernaut,"User automatically gets an UNO and they must briefly show everyone their last card.",1,one
+17,Double-Penetrating Unkempt Harold,"Any plus cards' value (including the ones from this card) gets doubled. This lasts for 3 turns.",3,all
+18,Once More!,"User can place down any additional card after placing down this wild card.",1,one
+19,Meet the Spy,"User can look at any person's hand (once).",1,one
+20,Harvester,"Everyone draws 2 cards.",1,all
+21,(Not) UNO Dare!(tm),"User chooses a player to do a certain task. Said player can refuse to do the task by drawing 4 cards.",1,one
+22,Phoenix Down,"User chooses any one card from the discard pile.",1,one
+23,Among Us,"User gets to steal a turn from a chosen player (They get to play on the chosen person's turn).",1,one
+24,Phoenix Down,"User chooses any one card from the discard pile.",1,one
+25,Student Debt,"User picks up three quarters (3/4) of the entire deck.",1,one
+26,Eye for an Eye,"A user will get their card's effects when its played (excluding reverses or wild cards). This lasts for 3 turns.",3,one
+27,Stupid,"User briefly shows everyone their entire hand.",1,one
+28,Exodia (The Forbidden One),"A player automatically wins if they get a perfect sequence of 5 numbers of the same color. This lasts for 25 turns.",30,all
+29,Made in Heaven,"Everyone draws a new hand from the main pile equal to the amount they currently have. Their old deck is put into the discard pile.",1,all
+30,Trading Game,"Everyone swaps hands with the person next to them based on turn order.",1,all
+31,Colorblind,"User cannot place down a card that is of the same color as the top pile. This lasts for 3 turns.",3,one
+32,Your Eternal Reward,"User swaps hands with the person who has the least amount of cards.",1,one
+33,Dead Ringer,"Anyone who recieves an UNO within 5 turns automatically draws 2 cards.",5,all
+34,Cards Against Humanity,"The person who took a shit most recently discards two cards.",1,all
+35,Panic Button,"Everyone must immediately play all their plus cards in order (+2's and +4 Wilds). They all stack until it reaches a person with no wild card.",1,all
+36,Sisyphus,"For three turns all UNOs will be nullified.",1,one
+37,Communism,"Anyone with a red card must distribute all their cards equally so that they all have the same number of cards. Remainders are discarded.",1,all
+38,Gold Experience Requiem,"All regular special cards now act as regular cards. This lasts for 2 turns.",2,all
+39,Lucky Sevens,"Anyone with a 7 in their hand discards those cards.",1,all
+40,Snake Eyes,"Anyone with a 1 in their hand draws one card.",1,all
+41,Truly an UNO Moment,"The next player draws 10 cards. Can be stacked.",1,one
+42,UNO Flip,"For 1 turn, all players must show their hand.",1,all
+43,Sentry Buster,"The next player must draw cards equal to the amount of special cards they currently have.",1,one
+44,Dead by Daylight Balancing,"For 2 turns, the number of cards a player draws is dependent on the number of cards they have in their hand at the start of their turn. (<= 3 cards is +3, 4-7 cards is +2, and >= 8 cards is +1 cards). This rule does not apply to plus cards and abilities.",2,all
+45,Peace Treaty,"All players must discard all their special cards.",1,all
+46,Trade Hands,"User must trade a random card with a chosen player's random card.",1,one
+47,Crawling - Linkin Park,"User can only play once every 2 turns. This lasts for 4 turns.",4,one
+48,The Immovable Object,"User cannot draw or place down cards through any means. This lasts for 2 turns.",2,one
+49,Song of Fast-Time,"Everyone's cards are reduced by 2.",1,all
+50,BTS Stan,"In 2 minutes, the player next to the user must perform a BTS dance routine or draw 4 cards.",1,one
+51,Memory,"The next player must guess the previous 2 cards that were played or draw 2 cards.",1,one
+52,The Cheese Touch,"Any player who has yellow cards must draw 2 cards.",1,all
+53,THIS LOOKS LIKE VOMIT EW EW EWWWW,"All players must discard their green cards.",1,all
+54,Epitaph,"The next wild card the user plays must have them look at one player's cards (The user must play a wild card within the next 4 turns).",4,one
+55,Robin Hood,"The user chooses a player and look at their cards. They may take any one of their cards and give it to another.",1,one
+56,Clash Hands,"The user chooses any two players (but the user themself) to swap hands with each other.",1,one
+57,frick u in particular,"User chooses a player. That player must keep drawing cards until they draw a card with a color of the user's choosing.",1,one
+58,Domino's Pizza Feat. Hatsune Miku,"In 10 seconds, the player next to the user must name a Vocaloid song or draw 4 cards.",1,one
+59,Gilded Armor,"The user is immune from all special cards but is not able to play special cards themselves. This lasts for 3 turns.",3,one
+60,Magnet,"The user takes one special card from each player's hand (if any).",1,one
+61,Greedy,"The user must swap hands with the player who has the most cards. This does nothing if the user already has the least cards.",1,one
+62,Win or Draw 30,"A player automatically wins if they have 30 or more cards. This lasts for 4 turns.",4,all
+63,Keep Shouting and No One Dies!,"All players are forced to play special cards. If a player does not have a special card in their hand, they are forced to draw 2 cards. This lasts for 3 turns.",3,all
+64,my favorit colr is blorple,"User must keep drawing until they get their hand's most prominent color.",1,one
+65,What's new Pussycat?,"User must keep drawing until they get a card with a 2 or a 7.",1,one
+66,I'm Your Huckleberry,"All special cards (but reverses) are redirected towards the user. This lasts for 2 turns.",2,one
+67,Weezer,"All players draw 4 cards.",1,all
+68,Debilitate,"User cannot play the card of the current color or number at the time this is in effect.",1,one
+69,Color Hyperfixation,"The next time someone plays the user's most common color, the user must choose the next color. This has to be done within 3 turns.",3,one
+70,Royal Flush,"If a player has a skip, reverse, and a draw card of the same color, they discard their remaining cards. This lasts for 5 turns.",5,all
+71,Filthy Acts at a Reasonable Price,"All players must discard any duplicate cards",1,all
+72,DRAGON INSTAAALLLLL,"For 2 turns, all of the user's numbered cards count as wild cards.",2,one
+73,What's 9 plus 10?,"All players must add up the total value of their numbered cards. The players who are not closest to 21 (nor over 21) must all draws 2 cards",1,all
+74,Default Settings,"All house rules, such as stacking, jump ins, special cards from certain versions, etc., are not allowed for 6 turns. This does not apply to RTD effects.",6,all
+75,Bonus Package,"All plus cards are added by two. This lasts for 3 turns.",3,all
+76,Maxx-C,"Anytime another player plays a special card, the user must draw 1 card. This lasts for 2 turns.",2,one
